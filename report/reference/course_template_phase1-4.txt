@@ -1,0 +1,370 @@
+Project Phase 1: Identifying Potential Issues(10/6)
+1. Objective
+The goal of this phase is to identify 3–4 potential business issues affecting the organization you are working with or researching. This phase sets the foundation for the project by encouraging critical thinking, problem identification, and data-driven (or observation-driven) justification.
+2. Deliverables
+Students must submit:
+Report (1–2 pages):
+A list of 3–4 well-defined issues relevant to the business.
+Justifications for each issue, supported by either:
+Numerical data, where available (e.g., RevPAR trends, customer churn rates).
+Observations or qualitative evidence, where numerical data is not yet available (e.g., recurring negative reviews, operational bottlenecks).
+Categorization of the issues (e.g., critical, moderate, or exploratory) with reasons for their prioritization.
+Supporting Visuals (as needed):
+Charts, graphs, or tables summarizing quantitative evidence (if applicable).
+Conceptual diagrams for qualitative issues (if preferred).
+3. Instructions
+Understand the Context Reflect on your organization or business unit. Identify broad operational areas such as revenue generation, customer satisfaction, employee management, or marketing performance. Observe or collect preliminary data to identify areas that may indicate potential issues.
+Identify 3–4 Issues Clearly state each issue in 1–2 sentences.
+Example for a data-driven issue: Low RevPAR is affecting revenue performance. Evidence: The RevPAR for the last three months has been $70, while the market average is $100, indicating a 30% gap.
+Example for an observation-driven issue: Negative guest reviews on social media suggest dissatisfaction with service quality. Evidence: Multiple complaints mention slow check-in times and unclean rooms.
+Justify Each Issue Provide reasoning or evidence supporting why this issue is significant to the business:
+If data is available, use descriptive statistics, benchmarks, or trends.
+If data is unavailable, use qualitative evidence or observations, such as:
+Recurring themes in guest reviews.
+Observed inefficiencies during walkthroughs or audits.
+Categorize the Issues Assign each issue to one of the following categories:
+Critical: Issues that must be addressed immediately due to their significant business impact.
+Moderate: Issues that are important but may not be as urgent.
+Exploratory: Potential issues that need further investigation to determine their impact.
+Justify your categorization with reasoning or data.
+Include Supporting Visuals (As Needed)
+For quantitative issues: Include visuals like bar charts, line graphs, or tables summarizing the evidence.
+For qualitative issues: Use conceptual diagrams, photos, or screenshots (e.g., examples of negative reviews) if relevant.
+Propose Next Steps (Optional) Briefly suggest what steps might be taken to further explore or address each issue.
+4. Evaluation Criteria (10 Points Total)
+Criterion
+Description
+Points
+a. Clarity of Issues
+Are the identified issues well-defined and relevant to the business context? Are they clearly articulated in simple, actionable terms?
+3
+b. Justification and Evidence
+Are the issues supported by sufficient evidence (quantitative or qualitative)? Do the justifications demonstrate critical thinking and relevance?
+5
+c. Categorization and Prioritization
+Are the issues appropriately categorized as critical, moderate, or exploratory? Is the prioritization clearly justified?
+2
+5. Notes for Students
+If You Have Data: Use available data to calculate metrics or trends that support your identified issues (e.g., RevPAR, customer churn, employee turnover rates). Highlight patterns or anomalies that indicate potential problems.
+If You Do Not Have Data: Focus on qualitative observations, such as recurring complaints or patterns in guest feedback, or operational inefficiencies observed during walkthroughs or audits. Propose what data might be needed to investigate these issues further.
+Creative Interpretation: Think beyond immediate operational metrics. Consider broader issues like team communication, marketing effectiveness, or workflow inefficiencies. Connect qualitative observations to potential data collection needs.
+Flexibility with Visuals: Visuals are encouraged for clarity but not mandatory. Use them if they help illustrate your points.
+
+Example Submission – Project Phase 1: Identifying Potential Issues
+Student/Group Name: Project Title:
+1. Business Context
+Organization: [Name of the organization or business unit]
+Industry: [Hospitality, Tourism, etc.]
+Overview: Provide a brief description of the organization, including its key operations, target market, and any known challenges. (Approximately 3–4 sentences.)
+2. Identified Issues
+Issue 1: [Title of the Issue]
+a) Description: Clearly define the issue in 1–2 sentences.
+Example: Low RevPAR is impacting the property's overall revenue performance.
+b) Evidence:
+For quantitative issues: Include relevant data points (e.g., RevPAR trends, benchmark comparisons).
+Example: The RevPAR for the past three months is $70, compared to the market average of $100.
+For qualitative issues: Summarize observations or qualitative feedback.
+Example: Guests have frequently mentioned slow check-in times in social media reviews.
+c) Impact: Briefly explain why this issue is significant to the organization.
+Example: Lower RevPAR places the property at a disadvantage compared to competitors, impacting profitability and long-term financial health.
+Issue 2, Issue 3, etc.
+3. Categorization of Issues
+For each issue, assign one of the following categories:
+Critical: Immediate attention required due to high impact.
+Moderate: Important but less urgent.
+Exploratory: Requires further investigation to confirm the impact.
+Example Table:
+Issue
+Category
+Justification
+Low RevPAR
+Critical
+Directly impacts profitability and competitiveness.
+Negative Reviews
+Moderate
+Highlights potential service quality issues but requires more data to confirm.
+Staff Scheduling
+Exploratory
+Observed inefficiencies may lead to high labor costs; further data collection needed.
+4. Supporting Visuals
+(Include charts, graphs, or other visuals if applicable.)
+Example Visual 1: Line graph showing RevPAR trends over six months.
+Example Visual 2: Word cloud or screenshot summarizing recurring themes in guest reviews.
+5. Next Steps (Optional)
+Briefly outline what steps you propose to investigate or address the issues further.
+Example:
+Conduct a survey to understand the root causes of guest dissatisfaction.
+Collect additional booking data to analyze seasonal trends affecting RevPAR.
+6. References (Optional)
+(If you used external sources, such as benchmarks or industry reports, include them here.)
+
+Project Phase 2: Generating Research Questions(10/13)
+1. Objectives
+The purpose of this phase is to:
+a) Focus on one or more issues identified in Phase 1.
+b) Develop 3–4 well-defined research questions for each selected issue.
+c) Justify each research question by explaining its relevance, specificity, and alignment with the project's overall goals.
+2. Deliverables
+Students must submit:
+A Report (2–3 pages):
+A concise restatement of the selected issue(s).
+A clear list of research questions (3–4 per issue) that are specific, measurable, and actionable.
+Justifications for each research question, including their importance and relevance to the identified issue(s).
+Optional Visualizations: Any charts, graphs, or conceptual diagrams that help contextualize the research questions or the selected issue(s).
+3. Instructions
+Restate the Selected Issue(s) Provide a short summary of the issue(s) chosen from Phase 1.
+Example for a single issue: Issue: Low RevPAR at the property is affecting revenue performance and profitability. The average RevPAR for the past six months is $70, compared to a market average of $100.
+Example for multiple related issues: Issue 1: Low RevPAR due to ineffective pricing strategies. Issue 2: Guest dissatisfaction with service quality impacting repeat bookings.
+Develop 3–4 Research Questions per Issue Focus on crafting questions that are:
+Specific: Clearly define what you want to investigate.
+Measurable: Indicate how the question can be answered using data or observations.
+Relevant: Align the questions with the issue and business objectives.
+Example Research Questions:
+Quantitative:
+What factors most strongly predict RevPAR at the property?
+How do direct bookings compare to OTA bookings in terms of their impact on RevPAR?
+Qualitative:
+What themes emerge from guest reviews related to dissatisfaction with service quality?
+How do employees perceive the impact of workload on guest satisfaction?
+Justify Each Research Question Provide a brief explanation of why each research question is important for understanding or resolving the issue.
+Example Justifications:
+"Identifying key predictors of RevPAR will allow management to focus on high-impact factors, such as pricing or customer retention."
+"Analyzing guest review themes will help uncover specific service issues that need to be addressed to improve satisfaction."
+Connect Questions to Broader Business Goals Explain how answering these questions will help address the selected issue(s) or contribute to better decision-making.
+Example: "Understanding the role of booking channels in RevPAR performance will inform strategies to shift more bookings toward direct channels, reducing OTA commissions and improving profitability."
+Optional Visualizations Use diagrams or conceptual frameworks to show relationships between issues, questions, and objectives.
+Example: A flowchart linking "Low RevPAR" to potential contributing factors (e.g., "Seasonality," "Occupancy Rates," "ADR").
+4. Evaluation Criteria (10 Points Total)
+Criterion
+Description
+Points
+a. Clarity of Research Questions
+Are the research questions specific, measurable, and actionable?
+5
+b. Relevance to the Selected Issue(s)
+Are the questions directly aligned with the issue(s) and the project's objectives?
+3
+c. Justifications
+Are the justifications logical, well-articulated, and tied to the business context?
+2
+5. Notes for Students
+Focus on Questions Only: Do not include detailed discussions of datasets, methods, or tools at this stage; these will be addressed in Phase 3. While you should still think about these aspects, they are not required for this phase.
+Single or Multiple Issues: If focusing on multiple related issues, ensure that the research questions for each issue are distinct but connected.
+Use Flexible Question Types: Include a mix of quantitative and qualitative questions if applicable.
+Optional Visuals: Visuals can be added to enhance clarity but are not mandatory.
+
+Example Submission – Phase 2: Developing Research Questions
+Selected Issue: Low RevPAR (Revenue Per Available Room)
+Summary: The property has experienced a consistent decline in revenue per available room (RevPAR) over the last six months. The current RevPAR averages $70, significantly below the market average of $100 for comparable properties. This issue impacts overall profitability and operational efficiency. Contributing factors may include pricing strategy inefficiencies, over-reliance on high-commission OTAs, and seasonal demand fluctuations.
+Research Questions and Justifications
+Research Question 1: What factors most strongly predict RevPAR performance at the property?
+Justification: Understanding the drivers of RevPAR will allow the property to focus on high-impact areas such as pricing, occupancy rates, and customer segmentation. For example, identifying if ADR (average daily rate) has a stronger influence on RevPAR than occupancy would guide decisions on adjusting pricing strategies or marketing efforts.
+Link to Business Objective: This question directly addresses the need to optimize revenue management strategies by pinpointing the variables that most influence RevPAR. Insights will help prioritize operational adjustments.
+Research Question 2: How does RevPAR vary across room types and booking channels?
+Justification: Analyzing room type and booking channel contributions to RevPAR will highlight which combinations are most profitable. For example: Are suites underperforming due to poor pricing, or are they frequently booked via OTAs with high commission rates? Are direct bookings (lower commission) associated with certain room types that could be prioritized in promotions?
+Link to Business Objective: This question informs pricing and marketing strategies by revealing high-performing room types and preferred booking channels. Shifting efforts toward more profitable channels (e.g., direct bookings) could reduce reliance on costly OTAs and improve margins.
+Research Question 3: How do seasonal trends affect RevPAR performance at the property?
+Justification: Seasonal trends are often overlooked in revenue management, yet they significantly impact booking behavior. For example: Does the property experience consistent dips during off-peak months that could be addressed with targeted promotions? Are there opportunities to adjust pricing during high-demand periods to maximize revenue?
+Link to Business Objective: Understanding seasonal patterns will enable better demand forecasting and dynamic pricing strategies, helping the property to maintain steady revenue across the year.
+Research Question 4: What themes emerge from guest reviews regarding dissatisfaction with service quality?
+Justification: Recurring themes in guest reviews often point to operational issues affecting the guest experience. For instance: Guests may mention long check-in times, unclean rooms, or poor staff responsiveness as reasons for dissatisfaction. These issues not only affect guest satisfaction but also impact repeat bookings, which are critical to maintaining steady revenue streams.
+Link to Business Objective: Addressing the root causes of guest dissatisfaction will improve service quality, enhance guest loyalty, and indirectly boost RevPAR by increasing repeat bookings and positive word-of-mouth.
+Optional Supporting Visuals
+Example Visuals to Include:
+Bar Chart: Comparing monthly RevPAR performance of the property against the market average for the last six months. Purpose: Visualize the gap and set the context for investigating key predictors of RevPAR.
+Pie Chart: Proportion of bookings by channel (e.g., OTAs, direct, corporate). Purpose: Justify the focus on booking channels as a potential area for improvement.
+Word Cloud: Most frequently mentioned terms in guest reviews related to service quality. Purpose: Highlight recurring issues (e.g., "cleanliness," "check-in delays").
+
+Project Phase 3: Research Proposal(10/20)
+1. Objectives
+In this phase, students will:
+Develop a detailed research proposal based on the selected issue(s) and research questions from Phase 2.
+Identify possible variables, alternative data sources, and methods/tools to address the research questions.
+Discuss the reasoning behind the choice of methods/tools, their feasibility, and potential challenges.
+Provide a preliminary framework for how the analysis will be carried out, setting the foundation for the final project.
+2. Deliverables
+Research Proposal Document (3–6 pages):
+Restate the selected issue(s) and associated research questions.
+Provide a detailed discussion of potential variables, datasets, and alternative sources for each question.
+Outline possible methods and tools for analysis, including the rationale for their selection.
+Discuss expected outcomes and challenges, focusing on feasibility and potential adjustments.
+Optional Supporting Visuals: Visuals such as tables, graphs, or diagrams to clarify relationships between questions, data, and methods (if they enhance the explanation).
+3. Instructions
+a) Restate Selected Issue(s) and Research Questions Begin with a concise summary of the selected issue(s) and associated research questions. Clearly articulate how these questions align with business goals.
+b) Identify Variables and Data Sources For each research question:
+List potential variables needed to answer the question. Example: For a question about RevPAR predictors, variables may include ADR, occupancy, room type, and booking channel.
+Propose primary data sources and alternative options:
+Primary Source Example: PMS data for operational metrics.
+Alternative Source Example: STR reports or market benchmarking data if PMS data is incomplete.
+Highlight key variables and their relevance to the research question.
+c) Propose Tools and Methods For each research question, describe:
+Methods: Multiple possible methods (e.g., regression analysis, thematic analysis) and why they are appropriate. Example: Regression analysis for understanding predictors, and thematic analysis for exploring guest reviews.
+Tools: Multiple possible tools (e.g., Excel, Python, Tableau) and their suitability. Example: Excel for basic calculations, Tableau for visualizing trends, Python for advanced statistical modeling.
+Explain why specific methods/tools were chosen over others, addressing feasibility and relevance.
+d) Outline the Analytical Process Provide a clear plan for how the data will be analyzed to answer each research question. Example for a time-series analysis:
+Step 1: Import PMS data into Excel.
+Step 2: Clean the dataset to remove missing values and inconsistencies.
+Step 3: Use Python for time-series analysis to identify seasonal patterns.
+e) Discuss Feasibility, Challenges, and Adjustments
+Acknowledge that not all analyses may be fully realizable in the final phase.
+Highlight potential issues, such as:
+Data availability or quality challenges.
+Technical limitations (e.g., lack of software proficiency).
+Propose possible adjustments or alternative approaches. Example: If STR data is unavailable, use publicly available benchmarking data or extrapolate from existing PMS data.
+f) Describe Expected Outcomes Clearly state what insights or results are expected for each research question. Connect these outcomes to business decisions or objectives. Example: "Regression analysis will identify key predictors of RevPAR, allowing management to prioritize factors such as ADR and occupancy."
+g) Optional Visuals Include visuals where they add clarity, such as:
+Tables linking research questions to variables, methods, and tools.
+Flowcharts showing the relationships between issues, questions, and proposed analyses.
+4. Evaluation Criteria
+Criterion
+Description
+Points
+1. Clarity and Relevance of Proposal
+Are the issue(s), research questions, and proposed analyses clearly stated and logically connected?
+10
+2. Comprehensiveness of Variables and Data Sources
+Are the proposed variables and data sources well-detailed, with viable alternatives provided?
+10
+3. Appropriateness of Tools and Methods
+Are the suggested tools and methods logical, feasible, and aligned with the research questions?
+5
+4. Feasibility and Challenges
+Are challenges identified realistically, with practical solutions or adjustments proposed?
+5
+
+Example Submission – Project Phase 3
+Title: Understanding Drivers of Low RevPAR and Operational Efficiency Student/Group Name:
+1. Selected Issue(s) and Research Questions
+Selected Issue: Low RevPAR
+Summary: The property's RevPAR has consistently underperformed relative to competitors ($70 vs. $100) over the past six months. Beyond pricing and occupancy factors, other operational and guest experience variables may contribute to this gap. Investigating these additional drivers will provide actionable insights for improving revenue and overall property performance.
+Research Questions:
+How do operational variables (e.g., housekeeping efficiency, staff-to-guest ratios) affect RevPAR?
+How does the guest booking experience (e.g., ease of use on direct booking channels) influence RevPAR?
+How do customer satisfaction metrics and review sentiment impact RevPAR?
+2. Variables and Data Sources
+Research Question 1: Operational Efficiency and RevPAR
+Key Variables:
+Housekeeping efficiency (e.g., average cleaning time per room).
+Staff-to-guest ratios during peak periods.
+Time to prepare rooms for turnover.
+Primary Data Source: Operational logs for housekeeping performance and staffing schedules.
+Alternative Data Source: Internal surveys or walkthrough audits to validate operational bottlenecks.
+Research Question 2: Guest Booking Experience and RevPAR
+Key Variables:
+Conversion rates on direct booking channels.
+Time to complete bookings on the website.
+Abandonment rates during the booking process.
+Primary Data Source: Website analytics and direct booking platform reports.
+Alternative Data Source: Guest feedback surveys focused on booking experiences.
+Research Question 3: Customer Satisfaction and RevPAR
+Key Variables:
+Overall satisfaction scores (e.g., 1–10 ratings).
+Review sentiment (positive, neutral, negative).
+Specific complaints in reviews (e.g., cleanliness, service delays).
+Primary Data Source: Social media and OTA review data (e.g., TripAdvisor, Google Reviews).
+Alternative Data Source: Internal post-stay surveys for detailed feedback.
+3. Proposed Tools and Methods
+For Research Question 1: Operational Efficiency and RevPAR
+Method: Correlation and regression analysis.
+Tools: Python (pandas, statsmodels), Tableau (visualization).
+Rationale: Regression will quantify the impact of operational variables (e.g., staff-to-guest ratios) on RevPAR. Tableau can help visualize trends or bottlenecks.
+For Research Question 2: Guest Booking Experience and RevPAR
+Method: Funnel analysis and sentiment analysis of guest feedback.
+Tools: Google Analytics for booking platform data, Python (NLTK for sentiment analysis).
+Rationale: Funnel analysis will identify where users drop off during the booking process, while sentiment analysis can provide insights into qualitative feedback.
+For Research Question 3: Customer Satisfaction and RevPAR
+Method: Sentiment analysis and thematic coding.
+Tools: Python (NLTK, TextBlob), Excel for manual coding if needed.
+Rationale: Sentiment analysis will reveal the tone of guest reviews, and thematic coding can identify recurring complaints linked to lower satisfaction and revenue.
+
+4. Analytical Process
+Research Question 1: Operational Efficiency
+Step 1: Extract operational logs for housekeeping efficiency and staffing schedules.
+Step 2: Clean and preprocess the data to calculate averages (e.g., cleaning time per room).
+Step 3: Perform regression analysis to identify significant operational predictors of RevPAR.
+Step 4: Visualize results (e.g., scatter plots of cleaning efficiency vs. RevPAR).
+Research Question 2: Booking Experience
+Step 1: Analyze website analytics for abandonment rates and conversion rates.
+Step 2: Use Python to identify patterns in booking data (e.g., time to complete transactions).
+Step 3: Combine analytics data with guest survey responses for qualitative insights.
+Step 4: Perform funnel analysis to highlight drop-off points.
+Research Question 3: Customer Satisfaction
+Step 1: Scrape review data from TripAdvisor and Google Reviews.
+Step 2: Use NLTK to perform sentiment analysis (e.g., polarity scores for each review).
+Step 3: Code recurring themes in reviews (e.g., cleanliness, service delays).
+Step 4: Link satisfaction scores and review sentiment to RevPAR trends.
+
+5. Feasibility and Challenges
+Potential Challenges:
+Data Availability: Issue – Operational data may not be consistently logged. Mitigation – Use walkthrough audits or management interviews to validate assumptions.
+Data Quality: Issue – Guest reviews may contain unstructured text. Mitigation – Use Python for preprocessing (e.g., removing irrelevant text, handling typos).
+Tool Limitations: Issue – Limited access to advanced Google Analytics features. Mitigation – Rely on basic metrics or guest feedback surveys for alternative insights.
+6. Expected Outcomes
+Research Question 1: Operational Efficiency
+Insight: Identify bottlenecks (e.g., longer cleaning times) that negatively impact RevPAR.
+Business Decision: Improve staffing schedules or housekeeping processes to enhance room availability.
+Research Question 2: Booking Experience
+Insight: Highlight pain points (e.g., slow loading times, high abandonment rates) in the booking funnel.
+Business Decision: Optimize website usability to increase direct bookings and reduce reliance on OTAs.
+Research Question 3: Customer Satisfaction
+Insight: Identify recurring complaints (e.g., cleanliness) and their correlation with revenue trends.
+Business Decision: Target operational improvements to boost guest satisfaction and repeat bookings.
+7. Supporting Visuals
+Examples:
+Scatter Plot: Cleaning efficiency vs. RevPAR, highlighting operational bottlenecks.
+Funnel Diagram: Drop-off points in the booking process.
+Word Cloud: Common complaints from guest reviews (e.g., "dirty rooms," "slow check-in").
+
+Phase 4: Final Project – Comprehensive Research and Analysis
+1. Objectives
+The Final Project requires students to:
+Execute their research plan: Implement the research proposal developed in Phase 3, making adjustments as needed with instructor approval. This phase emphasizes applying business analytics to address real-world issues.
+Analyze and interpret data: Provide meaningful insights based on thorough analysis, ensuring findings are relevant to the selected issue(s).
+Develop actionable recommendations: Go beyond just realistic ideas — propose recommendations that consider doability, potential return on investment (ROI), and the broader impact on the organization.
+Reflect on challenges and lessons learned: Highlight the project's limitations, the obstacles encountered, and key takeaways for future projects.
+2. Deliverables
+a) Final Report (10–15 pages)
+Executive Summary: Provide a high-level overview of the project, key findings, and main recommendations. This should be concise (1 page) and tailored for busy executives.
+Introduction: Recap the selected issue(s) and research questions. If research questions or methods were modified, provide justifications for these changes.
+Methodology: Detail the datasets used, including their sources, structure, and preparation steps (e.g., data cleaning). Describe the tools and analytical methods used, and explain any changes from the Phase 3 plan.
+Findings: Present the results for each research question using clear visualizations (e.g., charts, graphs, or tables). Explain what the findings mean in the context of the business issue(s).
+Recommendations: Propose actionable strategies based on findings. Evaluate the recommendations in terms of feasibility, doability, and ROI. For example, suggest prioritizing actions that offer the highest impact relative to cost.
+Reflection: Discuss challenges faced (e.g., data limitations, methodological issues) and how they were addressed. Highlight limitations of the analysis and provide suggestions for improving similar projects in the future. Share key lessons learned and how these might inform future business analytics work.
+Conclusion: Summarize the key takeaways and offer suggestions for further research or next steps.
+Supplementary Material: Appendices for raw data and full statistical outputs (e.g., regression tables), detailed code/scripts used (Python, Power BI, Excel formulas), and any additional files required to replicate the analysis.
+3. Instructions
+Flexibility in Execution: Students may modify their research questions, methods, or tools with prior approval from the instructor. All modifications must be documented in the methodology section, along with a clear justification.
+Focus on Analysis and Interpretation: Present findings for each research question in a clear, structured format. Include visual aids to support interpretations and ensure that results are tied back to the original business issue.
+Develop Comprehensive Recommendations: Go beyond data insights to propose actionable strategies. Consider feasibility, doability, ROI, and organizational impact when crafting recommendations.
+Reflect on Challenges and Lessons: Discuss all aspects of the project, including:
+Challenges encountered during data collection or analysis.
+Methodological constraints and their impact on findings.
+Key takeaways and how these might apply to real-world decision-making.
+Structure and Presentation: Use professional formatting, clear headings, and concise language. Ensure visuals are relevant, clear, and integrated into the report.
+4. Evaluation Criteria (100 Points Total)
+Criterion
+Description
+Points
+a) Report Clarity and Structure
+Is the report logically organized and well-written? Are visuals and supplementary materials effectively integrated to support understanding?
+20
+b) Analysis and Findings
+Are the analyses thorough and aligned with the research questions? Are the findings meaningful, accurate, and well-supported by data?
+30
+c) Recommendations
+Are the recommendations actionable, realistic, and supported by findings? Do the recommendations consider feasibility, ROI, and broader business implications?
+30
+d) Reflection
+Does the reflection provide a balanced discussion of challenges, limitations, and lessons learned? Are the reflections meaningful and relevant to future projects?
+20
+5. Peer Review (For Group Projects)
+The final grades for group projects will be adjusted based on peer review feedback. A separate peer review form will evaluate each team member's:
+Contribution and participation.
+Effort and quality of individual work.
+Collaboration and communication skills within the group.
+6. Key Notes for Students
+Adjustments and Justifications: If proposed questions or methods need to be adjusted, seek instructor approval and provide a clear rationale in the methodology section.
+Files and Supplementary Material: Include all relevant files, such as raw data, Excel spreadsheets, Python scripts, and Power BI files, as part of your submission. These are essential for verifying your analysis.
+Recommendations: Prioritize recommendations that are not only realistic but also impactful in terms of cost-efficiency and ROI. Explain why these actions should be prioritized.
+Reflections: Reflect on every aspect of the project, from data challenges to methodological insights. Ensure this section provides actionable suggestions for improving future work.
+

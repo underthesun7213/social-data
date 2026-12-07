@@ -1,0 +1,62 @@
+Phase 1: Identifying Potential Issues (10 pts)
+Criterion
+Description
+Points
+a. Clarity of Issues
+Are the issues well-defined and relevant to the business context? Are they stated in simple, actionable terms?
+3
+b. Justification and Evidence
+Is there enough quantitative or qualitative evidence? Does the justification show critical thinking and relevance?
+5
+c. Categorization and Prioritization
+Is each issue categorized appropriately? Is the prioritization clearly justified?
+2
+
+Phase 2: Generating Research Questions (10 pts)
+Criterion
+Description
+Points
+a. Clarity of Research Questions
+Are the research questions specific, measurable, and actionable?
+5
+b. Relevance to the Selected Issue(s)
+Do the questions align directly with the issue(s) and the project objectives?
+3
+c. Justifications
+Are the justifications logical, well-articulated, and tied to the business context?
+2
+
+Phase 3: Research Proposal (30 pts)
+Criterion
+Description
+Points
+1. Clarity and Relevance of Proposal
+Are the issues, research questions, and proposed analyses clearly stated and logically connected?
+10
+2. Comprehensiveness of Variables and Data Sources
+Are the variables and data sources well-detailed, with viable alternatives?
+10
+3. Appropriateness of Tools and Methods
+Are the tools and methods logical, feasible, and aligned with the research questions?
+5
+4. Feasibility and Challenges
+Are the challenges realistic, with practical solutions or adjustments?
+5
+
+Phase 4: Final Project (100 pts)
+Criterion
+Description
+Points
+a) Report Clarity and Structure
+Is the report logically organized and well-written? Are visuals and supplementary materials effectively integrated?
+20
+b) Analysis and Findings
+Is the analysis thorough and aligned with the research questions? Are the findings meaningful, accurate, and supported by data?
+30
+c) Recommendations
+Are the recommendations actionable, realistic, and supported by the findings? Do they consider feasibility, ROI, and broader implications?
+30
+d) Reflection
+Is there a balanced discussion of challenges, limitations, and lessons learned? Is it meaningful for future projects?
+20
+

@@ -62,7 +62,7 @@ c = load("cohort")
 c = [r for r in c if "2019-03" <= r["segment"] <= "2020-06"]
 m = [r["segment"][2:] for r in c]
 v = [r["repurchase_90d_pct"] for r in c]
-col = [RED if r["segment"] in ("2019-03", "2019-11") else (G2 if r["segment"] <= "2019-11" else LIGHT) for r in c]
+col = [RED if r["segment"] in ("2019-09", "2019-11") else ("#EEEEEF" if r["segment"] < "2019-09" else (G2 if r["segment"] <= "2019-11" else LIGHT)) for r in c]
 fig, ax = plt.subplots(figsize=(7.2, 2.8))
 bars = ax.bar(m, v, color=col, width=0.7)
 labels(ax, bars)
@@ -71,7 +71,7 @@ ax.set_yticks([])
 ax.tick_params(axis="x", labelsize=7.5)
 ax.set_title("90-day repurchase rate of new customers, by first-purchase month (%)")
 from matplotlib.patches import Patch
-ax.legend(handles=[Patch(color=G2, label="window ends before closures"), Patch(color=RED, label="compared endpoints (2019-03, 2019-11)"),
+ax.legend(handles=[Patch(color="#DEDEDF", label="under 12 months of history (lapsed customers look new)"), Patch(color=RED, label="compared endpoints (2019-09, 2019-11)"),
                    Patch(color=LIGHT, label="window overlaps 2020 closures (not compared)")], fontsize=7, frameon=False, loc="upper right")
 save(fig, "fig2_cohort.png")
 
