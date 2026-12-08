@@ -1,5 +1,6 @@
 """Build the Phase 4 final report (.docx) from the figures in fig/ and the numbers verified in
 analysis/hm_tests_results.json and data/profile/analysis_*.json. Run make_figs.py first."""
+import re
 from pathlib import Path
 
 from docx import Document
@@ -62,15 +63,50 @@ def p(text="", bold_lead=None, italic=False, size=None, color=None, align=None, 
     return para
 
 
+URL_RE = re.compile(r"https?://\S+?(?=[.,;)]?(?:\s|$))")
+
+
+def hyperlink(para, url):
+    rel = para.part.relate_to(url, "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink", is_external=True)
+    h = OxmlElement("w:hyperlink")
+    h.set(qn("r:id"), rel)
+    r = OxmlElement("w:r")
+    rpr = OxmlElement("w:rPr")
+    c = OxmlElement("w:color")
+    c.set(qn("w:val"), "0563C1")
+    u = OxmlElement("w:u")
+    u.set(qn("w:val"), "single")
+    rpr.append(c)
+    rpr.append(u)
+    r.append(rpr)
+    t = OxmlElement("w:t")
+    t.text = url
+    r.append(t)
+    h.append(r)
+    para._p.append(h)
+
+
+def add_linked(para, text):
+    # plain text with any URL in it turned into a clickable link
+    pos = 0
+    for m in URL_RE.finditer(text):
+        if m.start() > pos:
+            para.add_run(text[pos:m.start()])
+        hyperlink(para, m.group(0))
+        pos = m.end()
+    if pos < len(text):
+        para.add_run(text[pos:])
+
+
 def bullets(items, style="List Bullet"):
     for it in items:
         para = doc.add_paragraph(style=style)
         if isinstance(it, tuple):
             r = para.add_run(it[0])
             r.bold = True
-            para.add_run(it[1])
+            add_linked(para, it[1])
         else:
-            para.add_run(it)
+            add_linked(para, it)
         para.paragraph_format.space_after = Pt(2)
 
 
@@ -477,6 +513,12 @@ bullets([
 doc.add_heading("Appendix C. Files to reproduce the analysis", level=1)
 p("All files are in the project repository; the raw Kaggle data is not redistributed and must be downloaded from Kaggle under its terms.")
 bullets([
+    "Project repository (code, workbook, aggregates, report and deck): https://github.com/underthesun7213/social-data",
+    "Raw data (transactions_train.csv, customers.csv, articles.csv): https://www.kaggle.com/competitions/h-and-m-personalized-fashion-recommendations/data",
+    "H&M Group reports: https://hmgroup.com/investors/reports/",
+])
+p("Files in the repository:", after=2)
+bullets([
     "analysis/hm_eda_cycle1.py, analysis/hm_eda_cycle2.py: cohorts, Kaplan–Meier, channel and closure analyses.",
     "analysis/hm_tests.py → analysis/hm_tests_results.json: chi-square, logistic regressions, ANOVA.",
     "analysis/hm_seasonality_check.py: weekly repurchase rates and the Black Friday check (RQ 1.1).",
@@ -493,8 +535,8 @@ doc.add_heading("Appendix D. References", level=1)
 bullets([
     "Fader, P. S., Hardie, B. G. S. & Lee, K. L. (2005). \"Counting your customers\" the easy way. Marketing Science, 24(2), 275–286.",
     "Gallino, S. & Moreno, A. (2014). Integration of online and offline channels in retail: The impact of sharing reliable inventory availability information. Management Science, 60(6), 1434–1451.",
-    "H&M Group (2022). H&M Personalized Fashion Recommendations [dataset]. Kaggle.",
-    "H&M Group. Annual reports FY2018–FY2025; full-year reports FY2018–FY2025; quarterly reports FY2018–FY2026 Q3.",
+    "H&M Group (2022). H&M Personalized Fashion Recommendations [dataset]. Kaggle. https://www.kaggle.com/competitions/h-and-m-personalized-fashion-recommendations/data",
+    "H&M Group. Annual reports FY2018–FY2025; full-year reports FY2018–FY2025; quarterly reports FY2018–FY2026 Q3. https://hmgroup.com/investors/reports/",
     "Kaplan, E. L. & Meier, P. (1958). Nonparametric estimation from incomplete observations. Journal of the American Statistical Association, 53(282), 457–481.",
     "Kumar, V. & Venkatesan, R. (2005). Who are the multichannel shoppers and how do they perform? Journal of Interactive Marketing, 19(2), 44–62.",
     "Lewis, M. (2006). Customer acquisition promotions and customer asset value. Journal of Marketing Research, 43(2), 195–203.",
